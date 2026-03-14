@@ -1,0 +1,52 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    margin: 20px;
+}
+
+body h1 {
+    color: red;
+}
+
+body h2 {
+    color: red;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+header nav a {
+    color: #62a87d;
+    padding: 10px;
+    text-decoration: none;
+}
+
+#principal {
+    background-color: aquamarine;
+    border: 1px solid black;
+    display: flex;
+    gap: 40px;
+    padding: 15px;   
+}
+
+#principal aside {
+    background-color: #6b86de;
+    border-radius: 5px;
+    padding: 15px;
+    width: 200px;
+    margin: 40px;
+    text-align: center;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    margin-top: 20px;
+}
